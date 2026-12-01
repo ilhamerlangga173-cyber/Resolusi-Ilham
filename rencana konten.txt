@@ -2,9 +2,6 @@ Rencana Konten
 - Javascript
 * ESP 36
 * Facebook
-
-- materi struktur data baru
-
 - PHP
 - HTML
 - CSS
@@ -14,3 +11,6 @@ rencana fitur 2
 - beli mobil
 - beli sepeda
 - beli baju
+rencana fitur 1
+- buat python
+- buat c++
