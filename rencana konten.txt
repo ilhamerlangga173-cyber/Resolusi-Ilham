@@ -2,10 +2,11 @@ Rencana Konten
 - Javascript
 * ESP 36
 * Facebook
-
-- materi struktur data baru
-
 - PHP
 - HTML
 - CSS
 - Framework
+
+rencana fitur 1
+- buat python
+- buat c++
