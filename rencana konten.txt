@@ -9,3 +9,8 @@ Rencana Konten
 - HTML
 - CSS
 - Framework
+
+rencana fitur 2
+- beli mobil
+- beli sepeda
+- beli baju
