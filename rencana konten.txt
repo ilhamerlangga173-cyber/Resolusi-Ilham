@@ -7,6 +7,10 @@ Rencana Konten
 - CSS
 - Framework
 
+rencana fitur 2
+- beli mobil
+- beli sepeda
+- beli baju
 rencana fitur 1
 - buat python
 - buat c++
